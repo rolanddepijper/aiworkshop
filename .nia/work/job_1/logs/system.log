@@ -1,0 +1,2 @@
+2026-08-28T14:43:55.078491Z  WARN nia::commands::input_validation: File missing file=issue.md
+2026-08-28T14:43:55.183739Z  WARN nia::commands::workflow: Validation warning: files missing but fallback available missing=["issue.md"]

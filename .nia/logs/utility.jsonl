@@ -1,0 +1,4 @@
+{"event_type":"config_change","field":"user_identity","timestamp":"2026-08-28T14:40:50.698554Z","old_value":null,"new_value":{"email":"rpy@progress.com","name":null}}
+{"event_type":"utility","command":"config user","timestamp":"2026-08-28T14:40:50.704782400Z","success":true}
+{"event_type":"config_change","field":"issue_id","timestamp":"2026-08-28T14:42:45.379623700Z","old_value":null,"new_value":"1"}
+{"event_type":"utility","command":"config set-issue","timestamp":"2026-08-28T14:42:45.387249900Z","parameters":{"issue_id":"1"},"success":true}
