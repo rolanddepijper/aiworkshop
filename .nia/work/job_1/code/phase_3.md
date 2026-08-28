@@ -54,6 +54,8 @@ USING business.EntityFactory FROM PROPATH.
 - [ ] USING statement for `business.EntityFactory` added
 - [ ] Include for `{business/ItemDataset.i}` added
 
+**Fix Applied (20260828):** USING statements must come before all compilable statements in ABL. Moved USING statements to appear immediately after file header comments and before `CREATE WIDGET-POOL` statement (previously they were after CREATE WIDGET-POOL). Affected file: `src/ItemWin.w`
+
 ---
 
 ## TASK-3.2: Remove Legacy Database Query Definitions

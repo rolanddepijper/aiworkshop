@@ -25,6 +25,10 @@
 /*          This .W file was created with the Progress AppBuilder.      */
 /*----------------------------------------------------------------------*/
 
+/* Include business entity classes */
+USING business.ItemEntity FROM PROPATH.
+USING business.EntityFactory FROM PROPATH.
+
 /* Create an unnamed pool to store all the widgets created 
      by this procedure. This is a good default which assures
      that this procedure's triggers and internal procedures 
@@ -34,10 +38,6 @@
 CREATE WIDGET-POOL.
 
 /* ***************************  Definitions  ************************** */
-
-/* Include business entity classes */
-USING business.ItemEntity FROM PROPATH.
-USING business.EntityFactory FROM PROPATH.
 
 /* Parameters Definitions ---                                           */
 
