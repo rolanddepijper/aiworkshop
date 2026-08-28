@@ -1,2 +1,5 @@
 2026-08-28T14:43:55.078491Z  WARN nia::commands::input_validation: File missing file=issue.md
 2026-08-28T14:43:55.183739Z  WARN nia::commands::workflow: Validation warning: files missing but fallback available missing=["issue.md"]
+2026-08-28T15:05:19.492718Z  WARN nia::output::file_tracker: File validation failed file=code/tasks.md baseline_exists=true
+2026-08-28T15:05:50.623173Z  WARN nia::agents::github_copilot: Authentication check timed out - agent may still be available agent="GitHub Copilot CLI" timeout_secs=15
+2026-08-28T15:05:50.623370Z  WARN nia::agents::checks: Authentication check timed out - assuming authenticated (agent may be slow) agent=GitHub Copilot CLI operation=authentication check timeout_secs=15
