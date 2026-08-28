@@ -1,0 +1,4 @@
+[copilot]
+code = { session_id = "aiworkshop-code-job_1", session_name = "aiworkshop-code-job_1" }
+issue_plan = { session_id = "4e8291cc-5715-4629-ac6c-8230f1ddc729", session_name = "aiworkshop-issue_plan-job_1" }
+code_review = { session_id = "9f4f5ed7-8c70-4b73-840b-c75ad84bbddb", session_name = "aiworkshop-code_review-job_1" }
